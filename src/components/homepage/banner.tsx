@@ -71,7 +71,7 @@ export function Banner() {
 
     async function loadBannerImages() {
       try {
-        const response = await fetch("http://localhost:5000/banner-images");
+        const response = await fetch("https://studiospace-backend-khaki.vercel.app/banner-images");
         if (!response.ok) {
           throw new Error(`Fetch failed: ${response.status}`);
         }

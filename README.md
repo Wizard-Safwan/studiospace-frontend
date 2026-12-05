@@ -6,7 +6,7 @@
 
 ## 🔗 Project Links
 
-* **Client Live Site URL:** [] 
+* **Client Live Site URL:** [https://studiospace-frontend-five.vercel.app] 
 * **Client GitHub Repository:** [https://github.com/Wizard-Safwan/studiospace-frontend.git]
 * **Server GitHub Repository:** [https://github.com/Wizard-Safwan/studiospace-backend.git]
 
@@ -35,8 +35,8 @@
 
 Use these credentials to evaluate protected routes, host listings, and booking capabilities:
 
-* **Email:** `some@gmail.com`
-* **Password:** `some12!`
+* **Email:** `david@gmail.com`
+* **Password:** `David123!`
 * **Google Social Login:** Accessible via the "Google Account" button on the login modal.
 
 ---
@@ -101,8 +101,3 @@ npm start
 ```
 
 Your client application will be running at `http://localhost:3000` and the server at `http://localhost:5000`.
-
-Done with the project, did not make any github commits, so trying to make meaningful git commits.(made 15)
-
-
-

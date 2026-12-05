@@ -12,7 +12,7 @@ interface PageProps {
 export async function generateMetadata({ params }: PageProps) {
   const { id } = await params;
   try {
-    const res = await fetch(`http://localhost:5000/studios/${id}`, {
+    const res = await fetch(`https://studiospace-backend-khaki.vercel.app/studios/${id}`, {
       cache: "no-store",
     });
     if (!res.ok) return { title: "Studio Details | StudioSpace" };
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps) {
 
 async function getStudio(id: string): Promise<StudioDetail | null> {
   try {
-    const res = await fetch(`http://localhost:5000/studios/${id}`, {
+    const res = await fetch(`https://studiospace-backend-khaki.vercel.app/studios/${id}`, {
       cache: "no-store",
     });
     if (!res.ok) return null;

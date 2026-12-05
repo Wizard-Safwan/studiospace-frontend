@@ -4,6 +4,7 @@ import { ArrowRight, Heart, RefreshCw, Star } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { API_BASE_URL } from "@/lib/api";
 
 export type Studio = {
   _id: string;
@@ -37,7 +38,13 @@ export function FeaturedStudios() {
         setError(null);
 
         // Fetch dynamic studio list using limit=6
-        const response = await fetch("http://localhost:5000/studios?limit=6");
+
+        const response = await fetch(
+          `${API_BASE_URL}/studios?limit=6`
+        );
+
+
+
         if (!response.ok) {
           throw new Error(`Failed to load studios (Status ${response.status})`);
         }

@@ -89,7 +89,7 @@ export default function MyListingsPage() {
     getTokenFromClient()
       .then((token) =>
         fetch(
-          `http://localhost:5000/studios?ownerEmail=${encodeURIComponent(email)}`,
+          `https://studiospace-backend-khaki.vercel.app/studios?ownerEmail=${encodeURIComponent(email)}`,
           {
             headers: {
               ...(token ? { Authorization: `Bearer ${token}` } : {}),
@@ -125,7 +125,7 @@ export default function MyListingsPage() {
     try {
       const token = await getTokenFromClient();
       const response = await fetch(
-        `http://localhost:5000/studios/${deleteTarget._id}`,
+        `https://studiospace-backend-khaki.vercel.app/studios/${deleteTarget._id}`,
         {
           method: "DELETE",
           headers: {
@@ -201,7 +201,7 @@ export default function MyListingsPage() {
         const fd = new FormData();
         fd.append("image", file);
 
-        const res = await fetch("http://localhost:5000/upload", {
+        const res = await fetch("https://studiospace-backend-khaki.vercel.app/upload", {
           method: "POST",
           headers: {
             ...(token ? { Authorization: `Bearer ${token}` } : {}),
@@ -270,7 +270,7 @@ export default function MyListingsPage() {
     try {
       const token = await getTokenFromClient();
       const response = await fetch(
-        `http://localhost:5000/studios/${editingStudio._id}`,
+        `https://studiospace-backend-khaki.vercel.app/studios/${editingStudio._id}`,
         {
           method: "PATCH",
           headers: {

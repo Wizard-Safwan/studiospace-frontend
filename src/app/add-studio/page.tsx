@@ -175,7 +175,7 @@ export default function AddStudioPage() {
         const fd = new FormData();
         fd.append("image", file);
 
-        const res = await fetch("http://localhost:5000/upload", {
+        const res = await fetch("https://studiospace-backend-khaki.vercel.app/upload", {
           method: "POST",
           headers: {
             ...(token ? { Authorization: `Bearer ${token}` } : {}),
@@ -312,7 +312,7 @@ export default function AddStudioPage() {
         setIsSubmitting(false);
         return;
       }
-      const res = await fetch("http://localhost:5000/studios", {
+      const res = await fetch("https://studiospace-backend-khaki.vercel.app/studios", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

@@ -73,7 +73,7 @@ export function BookingModal({ studio, isOpen, onClose }: BookingModalProps) {
         return;
       }
 
-      const response = await fetch("http://localhost:5000/bookings", {
+      const response = await fetch("https://studiospace-backend-khaki.vercel.app/bookings", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

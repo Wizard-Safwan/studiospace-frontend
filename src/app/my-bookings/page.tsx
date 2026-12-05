@@ -92,7 +92,7 @@ export default function MyBookingsPage() {
 
     getTokenFromClient()
       .then((token) =>
-        fetch(`http://localhost:5000/bookings/${encodeURIComponent(email)}`, {
+        fetch(`https://studiospace-backend-khaki.vercel.app/bookings/${encodeURIComponent(email)}`, {
           headers: {
             ...(token ? { Authorization: `Bearer ${token}` } : {}),
           },
@@ -126,7 +126,7 @@ export default function MyBookingsPage() {
     try {
       const token = await getTokenFromClient();
       const response = await fetch(
-        `http://localhost:5000/bookings/${cancelTarget._id}/cancel`,
+        `https://studiospace-backend-khaki.vercel.app/bookings/${cancelTarget._id}/cancel`,
         {
           method: "PATCH",
           headers: {
@@ -171,7 +171,7 @@ export default function MyBookingsPage() {
     try {
       const token = await getTokenFromClient();
       const response = await fetch(
-        `http://localhost:5000/bookings/${deleteTarget._id}`,
+        `https://studiospace-backend-khaki.vercel.app/bookings/${deleteTarget._id}`,
         {
           method: "DELETE",
           headers: {

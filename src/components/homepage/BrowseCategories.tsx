@@ -129,7 +129,7 @@ export function BrowseCategories() {
 
     async function loadDynamicCategories() {
       try {
-        const response = await fetch("http://localhost:5000/studios");
+        const response = await fetch("https://studiospace-backend-khaki.vercel.app/studios");
         if (!response.ok) return;
 
         const json: unknown = await response.json();

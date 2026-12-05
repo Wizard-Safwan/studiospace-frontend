@@ -114,7 +114,7 @@ export function StudiosPageClient() {
       try {
         setLoading(true);
         setError(null);
-        const res = await fetch("http://localhost:5000/studios");
+        const res = await fetch("https://studiospace-backend-khaki.vercel.app/studios");
         if (!res.ok) throw new Error(`Status ${res.status}`);
         const json: unknown = await res.json();
         const list: Studio[] = Array.isArray(json)
